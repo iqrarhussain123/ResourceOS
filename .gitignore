@@ -1,0 +1,9 @@
+*.exe
+*.o
+ResourceOS
+.cache/
+compile_commands.json
+*.bak*
+data/*.txt
+Report.docx
+*_Report.pdf

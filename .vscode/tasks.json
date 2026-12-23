@@ -1,0 +1,71 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build ResourceOS (With SFML)",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-g",
+                "-Wall",
+                "-std=c++17",
+                "-o",
+                "${workspaceFolder}/ResourceOS",
+                "${workspaceFolder}/src/main.cpp",
+                "${workspaceFolder}/src/Stack.cpp",
+                "${workspaceFolder}/src/DoublyLinkedList.cpp",
+                "${workspaceFolder}/src/Graph.cpp",
+                "${workspaceFolder}/src/MinHeap.cpp",
+                "${workspaceFolder}/src/BST.cpp",
+                "${workspaceFolder}/src/TopologicalSort.cpp",
+                "${workspaceFolder}/src/Scheduler.cpp",
+                "${workspaceFolder}/src/FileHandler.cpp",
+                "${workspaceFolder}/src/GUI.cpp",
+                "-lsfml-graphics",
+                "-lsfml-window",
+                "-lsfml-system"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            },
+            "problemMatcher": "$gcc",
+            "windows": {
+                "command": "C:/msys64/ucrt64/bin/g++.exe",
+                "options": {
+                    "env": { "PATH": "C:\\msys64\\ucrt64\\bin;${env:PATH}" }
+                }
+            }
+        },
+        {
+            "label": "Run ResourceOS",
+            "type": "shell",
+            "command": "${workspaceFolder}/ResourceOS",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "group": "test",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": true,
+                "panel": "shared"
+            },
+            "dependsOn": "Build ResourceOS (With SFML)",
+            "windows": {
+                "command": "chcp 65001 >nul && .\\ResourceOS.exe",
+                "options": {
+                    "cwd": "${workspaceFolder}",
+                    "shell": { "executable": "cmd.exe", "args": ["/d", "/c"] },
+                    "env": { "PATH": "C:\\msys64\\ucrt64\\bin;${env:PATH}" }
+                }
+            }
+        }
+    ]
+}

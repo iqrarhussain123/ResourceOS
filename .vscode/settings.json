@@ -1,0 +1,24 @@
+{
+    "code-runner.runInTerminal": true,
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.clearPreviousOutput": true,
+    "code-runner.respectShebang": false,
+    "code-runner.executorMap": {
+        "cpp": "Set-Location \"${workspaceFolder}\"; C:\\msys64\\ucrt64\\bin\\g++.exe -g -Wall -std=c++17 -o ResourceOS.exe src/main.cpp src/Stack.cpp src/DoublyLinkedList.cpp src/Graph.cpp src/MinHeap.cpp src/BST.cpp src/TopologicalSort.cpp src/Scheduler.cpp src/FileHandler.cpp src/GUI.cpp -lsfml-graphics -lsfml-window -lsfml-system; if ($?) { .\\ResourceOS.exe }",
+        "shellscript": "& \"C:\\Program Files\\Git\\bin\\bash.exe\" \"$fullFileName\""
+    },
+    "code-runner.executorMapByFileExtension": {
+        ".sh": "& \"C:\\Program Files\\Git\\bin\\bash.exe\" \"$fullFileName\"",
+        ".cpp": "Set-Location \"${workspaceFolder}\"; C:\\msys64\\ucrt64\\bin\\g++.exe -g -Wall -std=c++17 -o ResourceOS.exe src/main.cpp src/Stack.cpp src/DoublyLinkedList.cpp src/Graph.cpp src/MinHeap.cpp src/BST.cpp src/TopologicalSort.cpp src/Scheduler.cpp src/FileHandler.cpp src/GUI.cpp -lsfml-graphics -lsfml-window -lsfml-system; if ($?) { .\\ResourceOS.exe }"
+    },
+    "C_Cpp.default.compilerPath": "C:/msys64/ucrt64/bin/g++.exe",
+    "C_Cpp.default.cppStandard": "c++17",
+    "C_Cpp.default.intelliSenseMode": "windows-gcc-x64",
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/src",
+        "C:/msys64/ucrt64/include"
+    ],
+    "clangd.arguments": [
+        "--compile-commands-dir=${workspaceFolder}"
+    ]
+}
